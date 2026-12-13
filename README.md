@@ -7,7 +7,7 @@ It runs each project's official installer. It is not affiliated with either proj
 
 ## Usage
 
-Requires Linux with systemd and root access. Replace `USERNAME` with your GitHub username.
+Requires Linux with systemd and root access.
 
 ```bash
 curl -fsSLO https://raw.githubusercontent.com/aminajari/pg-ctunnel/main/pg-ctunnel.sh
