@@ -34,10 +34,3 @@ sudo bash pg-ctunnel.sh cert example.com
 ```
 
 Port 80 on the domain must reach the Kharej server. If the domain points to the Iran server, forward port 80 through C-Tunnel.
-
-## Notes
-
-- Forward your inbound ports through C-Tunnel.
-- Keep setup links, API keys and private keys secret.
-- Third-party installers run as root. Review them before use.
-- Not yet tested on real servers.
