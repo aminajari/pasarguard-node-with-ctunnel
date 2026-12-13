@@ -10,7 +10,8 @@ It runs each project's official installer. It is not affiliated with either proj
 Requires Linux with systemd and root access.
 
 ```bash
-curl -fsSLO https://raw.githubusercontent.com/aminajari/pg-ctunnel/main/pg-ctunnel.sh
+curl -fsSLO 
+https://github.com/aminajari/pasarguard-node-with-ctunnel/blob/main/pg-ctunnel.sh
 ```
 
 1. Iran server (C-Tunnel only). Choose `Setup Iran` and copy the setup link:
