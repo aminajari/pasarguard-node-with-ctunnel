@@ -11,7 +11,7 @@ Requires Linux with systemd and root access.
 
 ```bash
 curl -fsSLO 
-https://github.com/aminajari/pasarguard-node-with-ctunnel/blob/main/pg-ctunnel.sh
+https://github.com/aminajari/pasarguard-node-with-ctunnel/main/pg-ctunnel.sh
 ```
 
 1. Iran server (C-Tunnel only). Choose `Setup Iran` and copy the setup link:
